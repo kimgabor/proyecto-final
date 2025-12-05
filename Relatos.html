@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revista - Edgar Allan Poe: Relatos (Collage)</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Georgia&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'poe-mint': '#9be3cc', 
+                        'poe-dark-teal': '#344955', 
+                        'poe-secondary-teal': '#486372', 
+                        'poe-black': '#000000', 
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Georgia', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #000000;
+        }
+        .page-container {
+            border: 4px solid #344955;
+        }
+    </style>
+</head>
+
+<body class="text-white">
+    <div class="page-container max-w-7xl mx-auto shadow-2xl shadow-poe-dark-teal/50">
+
+        <header class="bg-poe-mint text-poe-dark-teal py-6 text-center border-b-4 border-poe-dark-teal">
+            <p class="text-xs md:text-sm font-bold uppercase tracking-[0.5em] mb-1">
+                ARCHIVO LITERARIO
+            </p>
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight uppercase">
+                RELATOS
+            </h1>
+            <h2 class="text-lg md:text-xl font-medium tracking-widest mt-1">
+                EDGAR ALLAN POE
+            </h2>
+        </header>
+
+       <nav class="bg-poe-dark-teal text-white flex flex-wrap justify-center items-center py-3 text-sm border-b-2 border-poe-mint space-x-4 md:space-x-8 px-4">
+    
+    <svg class="h-6 w-6 fill-current text-poe-mint" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        </svg>
+    
+    <a href="index.html" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase border-r pr-4 border-poe-secondary-teal">INICIO</a>
+    
+    <a href="#" class="text-poe-mint font-bold uppercase">Relatos</a> <a href="#" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Poemas</a>
+    <a href="#" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Biografía</a>
+    
+    </nav>
+
+        <main class="bg-poe-dark-teal p-6 md:p-12">
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <a href="#" class="group block w-full bg-poe-secondary-teal rounded-lg overflow-hidden shadow-xl border-2 border-poe-dark-teal hover:border-poe-mint transition duration-300 transform hover:scale-[1.03]">
+                    <img src="https://placehold.co/600x400/333333/ffffff?text=CASA+USHER" 
+                         alt="Portada de La Caída de la Casa Usher" 
+                         class="w-full h-auto object-cover opacity-80 group-hover:opacity-100 transition duration-500"
+                         loading="lazy">
+                    <div class="p-4 text-center">
+                        <h3 class="text-2xl font-serif font-bold text-poe-mint group-hover:text-white transition duration-200">
+                            La Caída de Usher
+                        </h3>
+                        <p class="text-sm mt-1 text-gray-300">Terror, Gótico</p>
+                    </div>
+                </a>
+                
+                <a href="#" class="group block w-full bg-poe-secondary-teal rounded-lg overflow-hidden shadow-xl border-2 border-poe-dark-teal hover:border-poe-mint transition duration-300 transform hover:scale-[1.03]">
+                    <img src="https://placehold.co/600x800/000000/ffffff?text=EL+GATO+NEGRO" 
+                         alt="Portada de El Gato Negro" 
+                         class="w-full h-auto object-cover opacity-80 group-hover:opacity-100 transition duration-500"
+                         loading="lazy">
+                    <div class="p-4 text-center">
+                        <h3 class="text-2xl font-serif font-bold text-poe-mint group-hover:text-white transition duration-200">
+                            El Gato Negro
+                        </h3>
+                        <p class="text-sm mt-1 text-gray-300">Psicológico, Locura</p>
+                    </div>
+                </a>
+
+                <a href="#" class="group block w-full bg-poe-secondary-teal rounded-lg overflow-hidden shadow-xl border-2 border-poe-dark-teal hover:border-poe-mint transition duration-300 transform hover:scale-[1.03]">
+                    <img src="https://placehold.co/600x500/1D1D1D/ffffff?text=CALLE+MORGUE" 
+                         alt="Portada de Los crímenes de la calle Morgue" 
+                         class="w-full h-auto object-cover opacity-80 group-hover:opacity-100 transition duration-500"
+                         loading="lazy">
+                    <div class="p-4 text-center">
+                        <h3 class="text-2xl font-serif font-bold text-poe-mint group-hover:text-white transition duration-200">
+                            Calle Morgue
+                        </h3>
+                        <p class="text-sm mt-1 text-gray-300">Misterio, Policiaco</p>
+                    </div>
+                </a>
+                
+                <a href="#" class="group block w-full bg-poe-secondary-teal rounded-lg overflow-hidden shadow-xl border-2 border-poe-dark-teal hover:border-poe-mint transition duration-300 transform hover:scale-[1.03]">
+                    <img src="https://placehold.co/600x700/660000/ffffff?text=POZO+Y+PÉNDULO" 
+                         alt="Portada de El Pozo y el Péndulo" 
+                         class="w-full h-auto object-cover opacity-80 group-hover:opacity-100 transition duration-500"
+                         loading="lazy">
+                    <div class="p-4 text-center">
+                        <h3 class="text-2xl font-serif font-bold text-poe-mint group-hover:text-white transition duration-200">
+                            Pozo y Péndulo
+                        </h3>
+                        <p class="text-sm mt-1 text-gray-300">Tormento, Horror</p>
+                    </div>
+                </a>
+
+                <a href="#" class="group block w-full bg-poe-secondary-teal rounded-lg overflow-hidden shadow-xl border-2 border-poe-dark-teal hover:border-poe-mint transition duration-300 transform hover:scale-[1.03]">
+                    <img src="https://placehold.co/600x450/8B0000/ffffff?text=CORAZÓN+DELATOR" 
+                         alt="Portada de El Corazón Delator" 
+                         class="w-full h-auto object-cover opacity-80 group-hover:opacity-100 transition duration-500"
+                         loading="lazy">
+                    <div class="p-4 text-center">
+                        <h3 class="text-2xl font-serif font-bold text-poe-mint group-hover:text-white transition duration-200">
+                            Corazón Delator
+                        </h3>
+                        <p class="text-sm mt-1 text-gray-300">Culpa, Paranoia</p>
+                    </div>
+                </a>
+
+                <a href="#" class="group block w-full bg-poe-secondary-teal rounded-lg overflow-hidden shadow-xl border-2 border-poe-dark-teal hover:border-poe-mint transition duration-300 transform hover:scale-[1.03]">
+                    <img src="https://placehold.co/600x600/AA0000/ffffff?text=MUERTE+ROJA" 
+                         alt="Portada de La Máscara de la Muerte Roja" 
+                         class="w-full h-auto object-cover opacity-80 group-hover:opacity-100 transition duration-500"
+                         loading="lazy">
+                    <div class="p-4 text-center">
+                        <h3 class="text-2xl font-serif font-bold text-poe-mint group-hover:text-white transition duration-200">
+                            Muerte Roja
+                        </h3>
+                        <p class="text-sm mt-1 text-gray-300">Alegoría, Peste</p>
+                    </div>
+                </a>
+                
+                </div>
+            
+            <div class="text-center mt-10">
+                <button class="px-8 py-3 bg-poe-mint text-poe-dark-teal font-bold uppercase rounded-full shadow-lg hover:bg-white transition duration-300">
+                    Ver más Relatos (50+)
+                </button>
+            </div>
+
+        </main>
+        
+        <footer class="bg-poe-dark-teal text-poe-mint/50 text-center py-4 text-xs border-t-2 border-poe-secondary-teal">
+            <p>&copy; 2025 Revista Poe. Todos los derechos reservados al abismo.</p>
+        </footer>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revista - Edgar Allan Poe: Biografía</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Georgia&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'poe-mint': '#9be3cc', 
+                        'poe-dark-teal': '#344955', 
+                        'poe-secondary-teal': '#486372', 
+                        'poe-black': '#000000', 
+                        'poe-paper': '#f3e8d7', // Color Crema/Papel Antiguo para el texto principal
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Georgia', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #000000;
+        }
+        .page-container {
+            border: 4px solid #344955;
+        }
+        /* Estilo para simular el formato de un documento impreso */
+        .document-text {
+            line-height: 1.8;
+            letter-spacing: 0.01em;
+            text-align: justify;
+        }
+        /* Añade un sutil borde de sombra a la imagen para el efecto de documento */
+        .poe-portrait {
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+        }
+    </style>
+</head>
+
+<body class="text-white">
+    <div class="page-container max-w-7xl mx-auto shadow-2xl shadow-poe-dark-teal/50">
+
+        <header class="bg-poe-mint text-poe-dark-teal py-6 text-center border-b-4 border-poe-dark-teal">
+            <p class="text-xs md:text-sm font-bold uppercase tracking-[0.5em] mb-1">
+                EL HOMBRE DETRÁS DEL HORROR
+            </p>
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight uppercase">
+                BIOGRAFÍA
+            </h1>
+            <h2 class="text-lg md:text-xl font-medium tracking-widest mt-1">
+                EDGAR ALLAN POE
+            </h2>
+        </header>
+
+        <nav class="bg-poe-dark-teal text-white flex flex-wrap justify-center items-center py-3 text-sm border-b-2 border-poe-mint space-x-4 md:space-x-8 px-4">
+            
+            <svg class="h-6 w-6 fill-current text-poe-mint" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                 <path d="M17.47 2.22c-1.44-.33-3.18 0-4.66 1.05-1.48 1.05-2.22 2.37-2.96 3.7-.74 1.33-1.48 2.37-2.96 3.7-1.48 1.33-3.22 1.66-4.66 1.33A2.08 2.08 0 001 13.88c0 1.25.74 2.37 2.22 3.32C4.7 18.25 6.44 18.58 7.92 17.53c1.48-1.05 2.22-2.37 2.96-3.7.74-1.33 1.48-2.37 2.96-3.7 1.48-1.33 3.22-1.66 4.66-1.33A2.08 2.08 0 0023 10.12c0-1.25-.74-2.37-2.22-3.32C19.3 5.75 17.56 5.42 16.08 6.47c-1.48 1.05-2.22 2.37-2.96 3.7-.74 1.33-1.48 2.37-2.96 3.7-1.48 1.33-3.22 1.66 4.66-1.33C4.7 12.87 3.96 11.75 3.96 10.5c0-.42.06-.82.17-1.19.1-.36.27-.7.49-1.02.22-.32.51-.61.86-.88.35-.26.77-.48 1.25-.66.48-.19 1.01-.32 1.6-.4.59-.08 1.2-.08 1.84 0 .64.08 1.25.26 1.84.55.59.29 1.14.65 1.65 1.08.51.43.97.94 1.38 1.52.41.58.76 1.22 1.04 1.9.28.69.49 1.42.63 2.19.14.77.19 1.57.14 2.37-.05.8-.23 1.58-.55 2.33-.32.75-.78 1.45-1.38 2.08-.6.63-1.36 1.18-2.27 1.62-.91.44-1.97.77-3.18.99-1.21.22-2.55.33-4.02.33s-2.81-.11-4.02-.33c-1.21-.22-2.27-.55-3.18-.99-.91-.44-1.67-.99-2.27-1.62-.6-.63-1.06-1.33-1.38-2.08-.32-.75-.5-1.53-.55-2.33-.05-.8-.01-1.6.14-2.37.14-.77.35-1.5.63-2.19.28-.68.63-1.32 1.04-1.9.41-.58.87-1.09 1.38-1.52.51-.43 1.06-.79 1.65-1.08.59-.29 1.2-.47 1.84-.55.64-.08 1.25-.08 1.84 0 .59.08 1.11.21 1.6.4.49.19.91.41 1.25.66.35.27.64.56.86.88.22.32.39.66.49 1.02.11.37.17.77.17 1.19 0 .25-.03.49-.09.73-.06.24-.16.47-.28.68-.12.21-.27.41-.46.59-.18.18-.4.34-.64.47-.24.13-.5.23-.78.3-.28.07-.57.1-.87.1-.3 0-.59-.03-.87-.1-.28-.07-.54-.17-.78-.3-.24-.13-.46-.29-.64-.47-.18-.18-.34-.38-.46-.59-.12-.21-.22-.44-.28-.68-.06-.24-.09-.48-.09-.73 0-.25.03-.49.09-.73.06-.24.16-.47.28-.68.12-.21.27-.41.46-.59.18-.18.4-.34.64-.47.24-.13.5.23.78.3-.28.07-.57.1-.87.1-.3 0-.59-.03-.87-.1z" fill-rule="evenodd" clip-rule="evenodd"/>
+            </svg>
+            
+            <a href="index.html" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase border-r pr-4 border-poe-secondary-teal">INICIO</a>
+            <a href="#" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Relatos</a> 
+            <a href="#" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Poemas</a> 
+            <a href="#" class="text-poe-mint font-bold uppercase">Biografía</a> <svg class="h-6 w-6 fill-current text-poe-mint" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 18c-4.418 0-8-3.582-8-8s3.582-8 8-8 8 3.582 8 8-3.582 8-8 8zm-4-9a1 1 0 100 2 1 1 0 000-2zm8 0a1 1 0 100 2 1 1 0 000-2zm-4 4c-1.333 0-2.333.667-3 2h6c-.667-1.333-1.667-2-3-2z" fill-rule="evenodd" clip-rule="evenodd"/>
+            </svg>
+            
+            <a href="#" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Galería</a>
+            <a href="#" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Contacto</a>
+            <span class="ml-4 text-xs text-poe-mint opacity-75">EDICIÓN 2025</span>
+        </nav>
+
+        <main class="bg-poe-dark-teal p-6 md:p-12 min-h-screen">
+            
+            <div class="max-w-6xl mx-auto bg-poe-paper text-poe-dark-teal p-6 md:p-10 lg:p-16 rounded-xl shadow-2xl border-4 border-poe-secondary-teal">
+                
+                <div class="text-center mb-10 border-b pb-4 border-poe-secondary-teal">
+                    <h3 class="text-4xl font-serif font-bold italic mb-2">Una Vida Marcada por la Oscuridad</h3>
+                    <p class="text-sm font-sans uppercase tracking-widest text-gray-600">Boston, 19 de enero de 1809 — Baltimore, 7 de octubre de 1849</p>
+                </div>
+
+                <section class="mb-10 document-text">
+                    <h4 class="text-3xl font-serif font-bold text-poe-secondary-teal mb-4 border-l-4 border-poe-mint pl-4">I. Infancia y Años Formativos</h4>
+                    <p class="mb-4 first-letter:text-5xl first-letter:font-serif first-letter:text-poe-mint first-letter:mr-2 first-letter:float-left">
+                        Edgar Poe nació en Boston, Massachusetts, hijo de actores itinerantes. Quedó huérfano a una edad muy temprana, siendo acogido, aunque nunca adoptado formalmente, por **John y Frances Allan** de Richmond, Virginia. Su juventud estuvo marcada por las tensiones con su padrastro debido a las deudas de juego y sus aspiraciones literarias. Esta turbulenta relación y la pérdida de figuras maternas influyeron profundamente en los temas recurrentes de su obra: la melancolía, la muerte de mujeres bellas y la desesperación.
+                    </p>
+                    <p>
+                        Asistió brevemente a la **Universidad de Virginia**, pero se vio obligado a abandonarla por falta de fondos. Su carrera militar fue corta y terminó en un despido de la Academia Militar de West Point. A partir de 1831, Poe se dedicó plenamente a la literatura, aunque la pobreza se convertiría en una compañera constante.
+                    </p>
+                </section>
+                
+                <div class="my-10 float-right ml-8 mb-4 max-w-xs document-text">
+                    <img src="https://placehold.co/300x380/344955/f3e8d7?text=RETRATO+CLÁSICO+DE+POE" 
+                         alt="Retrato clásico de Edgar Allan Poe" 
+                         class="w-full h-auto poe-portrait border-4 border-poe-dark-teal" 
+                         loading="lazy">
+                    <p class="text-xs text-center mt-2 italic text-gray-600">
+                        El escritor en su época de mayor reconocimiento, circa 1845. La mirada intensa se convertiría en un sello de su leyenda.
+                    </p>
+                </div>
+
+                <section class="mb-10 document-text">
+                    <h4 class="text-3xl font-serif font-bold text-poe-secondary-teal mb-4 border-l-4 border-poe-mint pl-4">II. El Maestro del Relato Corto y Crítico Feroz</h4>
+                    <p class="mb-4">
+                        Poe fue uno de los primeros estadounidenses en intentar vivir únicamente de la escritura, un esfuerzo que, en el siglo XIX, era casi imposible. Trabajó como editor y crítico para varias revistas literarias, ganándose el apodo de **"The Tomahawk Man"** (El Hombre Hacha) por sus reseñas brutalmente honestas y mordaces.
+                    </p>
+                    <p class="mb-4">
+                        Su genio no solo residió en el terror. En 1841, publicó **"Los crímenes de la calle Morgue"**, un relato que es ampliamente reconocido como la primera historia de detectives en la historia de la literatura, sentando las bases del género policiaco moderno con el personaje de C. Auguste Dupin.
+                    </p>
+                    <p>
+                        El punto culminante de su carrera llegó en 1845 con la publicación del poema **"El Cuervo"**, que lo catapultó a la fama, aunque irónicamente, los derechos de autor apenas le generaron ganancias significativas, consolidando su reputación como un artista genial pero trágicamente incomprendido en vida.
+                    </p>
+                </section>
+                
+                <div class="clear-both"></div>
+
+                <section class="document-text mt-10">
+                    <h4 class="text-3xl font-serif font-bold text-poe-secondary-teal mb-6 border-l-4 border-poe-mint pl-4">III. Legado y Obras Inmortales</h4>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-sm">
+                        
+                        <div>
+                            <h5 class="text-xl font-serif font-bold text-poe-dark-teal mb-2">Relatos de Terror y Gótico</h5>
+                            <ul class="list-disc list-inside space-y-1 ml-4">
+                                <li class="text-poe-secondary-teal font-bold">El Corazón Delator (1843)</li>
+                                <li>El Gato Negro (1843)</li>
+                                <li>La Caída de la Casa Usher (1839)</li>
+                                <li>El Barril de Amontillado (1846)</li>
+                                <li>La Máscara de la Muerte Roja (1842)</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h5 class="text-xl font-serif font-bold text-poe-dark-teal mb-2">Poesía y Misterio</h5>
+                            <ul class="list-disc list-inside space-y-1 ml-4">
+                                <li class="text-poe-secondary-teal font-bold">El Cuervo (1845)</li>
+                                <li>Annabel Lee (1849)</li>
+                                <li>Los crímenes de la calle Morgue (1841) - Cuento Policiaco</li>
+                                <li>El Misterio de Marie Rogêt (1842)</li>
+                                <li>Ulalume (1847)</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </section>
+                
+                <div class="mt-12 pt-6 border-t border-poe-secondary-teal/50">
+                    <blockquote class="text-xl italic text-center font-serif text-poe-secondary-teal">
+                        "Todo lo que vemos o parecemos es tan solo un sueño dentro de un sueño."
+                    </blockquote>
+                </div>
+
+            </div>
+        </main>
+        
+        <footer class="bg-poe-dark-teal text-poe-mint/50 text-center py-4 text-xs border-t-2 border-poe-secondary-teal">
+            <p>&copy; 2025 Revista Poe. Todos los derechos reservados al abismo.</p>
+        </footer>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revista - Edgar Allan Poe: El Cuervo</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Georgia&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'poe-mint': '#9be3cc', 
+                        'poe-dark-teal': '#344955', 
+                        'poe-secondary-teal': '#486372', 
+                        'poe-black': '#000000', 
+                        'poe-paper': '#f3e8d7', 
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Georgia', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #000000;
+        }
+        .page-container {
+            border: 4px solid #344955;
+        }
+        /* Fondo con textura sutil para el área del poema */
+        .poem-bg {
+            background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAwL3N2ZyI+PGcgZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBmaWxsPSIjRjNFQ0Q4IiBkPSJNMCAwSDQwVjQwSDB6Ii8+PHBhdGggZD0iTTExIDcucjVoMS4yNWwyLjUgMy4zMjdoLjVsMS4yNS0xLjY2MyAxLjI1IDEuNjYzLjUtLjUwNCAxLjI1IDEuNjYzLjUtMS42NjNMMjMgMTQuNjk3bDEuMjUtMS42NjMuNSAxLjY2My0uNSAxLjY2My0xLjI1IDEuNjYzLTIuNS0zLjMzNi0xLjI1IDEuNjYzLTIuNS0zLjMzNi0xLjI1IDEuNjYzLTIuNS0zLjMzNi0xLjI1IDEuNjYzLTIuNS0zLjMzNnpNMjUgMjcuMzI3aC0xLjI1bC0yLjUtMy4zMzYuNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2M3ptLTcgMGgxLjI1bDIuNS0zLjMzNi0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2My0uNS0xLjY2M3ptLTEwIDBoMS4yNWwyLjUtMy4zMzYtLjUtMS42NjMtLjUtMS42NjMtLjUtMS.25-.5-1.25-.5-1.25-.5-1.25-.5-1.25-.5-1.25-.5-1.25-.5-1.25-.5-1.25-.5-1.25zIiBmaWxsPSIjRjNFQ0Q4IiBvcGFjaXR5PSIuMDYiLz48L2c+PC9zdmc+');
+            background-repeat: repeat;
+        }
+        /* Estilo para el contenido del poema */
+        .poem-text {
+            white-space: pre-wrap; /* Mantiene saltos de línea y espacios */
+            font-family: 'Georgia', serif; /* O una fuente más de manuscrito */
+            line-height: 1.8;
+            font-size: 1.15rem; /* Tamaño de fuente ligeramente más grande */
+            text-align: center; /* Centrar el poema */
+        }
+        /* Para hacer que las imágenes de la galería floten o estén alineadas con el texto */
+        .poem-image-left {
+            float: left;
+            margin-right: 2rem;
+            margin-bottom: 1.5rem;
+        }
+        .poem-image-right {
+            float: right;
+            margin-left: 2rem;
+            margin-bottom: 1.5rem;
+        }
+        /* Limpiar floats */
+        .clearfix::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+    </style>
+</head>
+
+<body class="text-white">
+    <div class="page-container max-w-7xl mx-auto shadow-2xl shadow-poe-dark-teal/50">
+
+        <header class="bg-poe-mint text-poe-dark-teal py-6 text-center border-b-4 border-poe-dark-teal">
+            <p class="text-xs md:text-sm font-bold uppercase tracking-[0.5em] mb-1">
+                EL LAMENTO DEL NUNCA MÁS
+            </p>
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight uppercase">
+                EL CUERVO
+            </h1>
+            <h2 class="text-lg md:text-xl font-medium tracking-widest mt-1">
+                POR EDGAR ALLAN POE
+            </h2>
+        </header>
+
+        <nav class="bg-poe-dark-teal text-white flex flex-wrap justify-center items-center py-3 text-sm border-b-2 border-poe-mint space-x-4 md:space-x-8 px-4">
+            
+            <svg class="h-6 w-6 fill-current text-poe-mint" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                 <path d="M17.47 2.22c-1.44-.33-3.18 0-4.66 1.05-1.48 1.05-2.22 2.37-2.96 3.7-.74 1.33-1.48 2.37-2.96 3.7-1.48 1.33-3.22 1.66-4.66 1.33A2.08 2.08 0 001 13.88c0 1.25.74 2.37 2.22 3.32C4.7 18.25 6.44 18.58 7.92 17.53c1.48-1.05 2.22-2.37 2.96-3.7.74-1.33 1.48-2.37 2.96-3.7 1.48-1.33 3.22-1.66 4.66-1.33A2.08 2.08 0 0023 10.12c0-1.25-.74-2.37-2.22-3.32C19.3 5.75 17.56 5.42 16.08 6.47c-1.48 1.05-2.22 2.37-2.96 3.7-.74 1.33-1.48 2.37-2.96 3.7-1.48 1.33-3.22 1.66 4.66-1.33C4.7 12.87 3.96 11.75 3.96 10.5c0-.42.06-.82.17-1.19.1-.36.27-.7.49-1.02.22-.32.51-.61.86-.88.35-.26.77-.48 1.25-.66.48-.19 1.01-.32 1.6-.4.59-.08 1.2-.08 1.84 0 .64.08 1.25.26 1.84.55.59.29 1.14.65 1.65 1.08.51.43.97.94 1.38 1.52.41.58.76 1.22 1.04 1.9.28.69.49 1.42.63 2.19.14.77.19 1.57.14 2.37-.05.8-.23 1.58-.55 2.33-.32.75-.78 1.45-1.38 2.08-.6.63-1.36 1.18-2.27 1.62-.91.44-1.97.77-3.18.99-1.21.22-2.55.33-4.02.33s-2.81-.11-4.02-.33c-1.21-.22-2.27-.55-3.18-.99-.91-.44-1.67-.99-2.27-1.62-.6-.63-1.06-1.33-1.38-2.08-.32-.75-.5-1.53-.55-2.33-.05-.8-.01-1.6.14-2.37.14-.77.35-1.5.63-2.19.28-.68.63-1.32 1.04-1.9.41-.58.87-1.09 1.38-1.52.51-.43 1.06-.79 1.65-1.08.59-.29 1.2-.47 1.84-.55.64-.08 1.25-.08 1.84 0 .59.08 1.11.21 1.6.4.49.19.91.41 1.25.66.35.27.64.56.86.88.22.32.39.66.49 1.02.11.37.17.77.17 1.19 0 .25-.03.49-.09.73-.06.24-.16.47-.28.68-.12.21-.27.41-.46.59-.18.18-.4.34-.64.47-.24.13-.5.23-.78.3-.28.07-.57.1-.87.1-.3 0-.59-.03-.87-.1-.28-.07-.54-.17-.78-.3-.24-.13-.46-.29-.64-.47-.18-.18-.34-.38-.46-.59-.12-.21-.22-.44-.28-.68-.06-.24-.09-.48-.09-.73 0-.25.03-.49.09-.73.06-.24.16-.47.28-.68.12-.21.27-.41.46-.59.18-.18.4-.34.64-.47.24-.13.5.23.78.3-.28.07-.57.1-.87.1-.3 0-.59-.03-.87-.1z" fill-rule="evenodd" clip-rule="evenodd"/>
+            </svg>
+            
+            <a href="index.html" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase border-r pr-4 border-poe-secondary-teal">INICIO</a>
+            <a href="#" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Relatos</a> 
+            <a href="poemas.html" class="text-poe-mint font-bold uppercase">Poemas</a> 
+            <a href="#" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Biografía</a> 
+            
+            <svg class="h-6 w-6 fill-current text-poe-mint" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 18c-4.418 0-8-3.582-8-8s3.582-8 8-8 8 3.582 8 8-3.582 8-8 8zm-4-9a1 1 0 100 2 1 1 0 000-2zm8 0a1 1 0 100 2 1 1 0 000-2zm-4 4c-1.333 0-2.333.667-3 2h6c-.667-1.333-1.667-2-3-2z" fill-rule="evenodd" clip-rule="evenodd"/>
+            </svg>
+            
+            <a href="#" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Galería</a>
+            <a href="#" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Contacto</a>
+            <span class="ml-4 text-xs text-poe-mint opacity-75">EDICIÓN 2025</span>
+        </nav>
+
+        <main class="bg-poe-dark-teal p-6 md:p-12 min-h-screen">
+            
+            <div class="max-w-4xl mx-auto bg-poe-paper text-poe-dark-teal p-6 md:p-10 lg:p-16 rounded-xl shadow-2xl border-4 border-poe-secondary-teal poem-bg">
+                
+                <h3 class="text-4xl font-serif font-bold italic text-center text-poe-dark-teal mb-8">
+                    El Cuervo
+                </h3>
+                <p class="text-sm font-sans uppercase tracking-widest text-center text-gray-600 mb-10">
+                    — Edgar Allan Poe (1845) —
+                </p>
+
+                <div class="clearfix mb-12">
+                    <img src="https://placehold.co/300x400/344955/f3e8d7?text=ILUSTRACIÓN+DEL+CUERVO" 
+                         alt="Ilustración de un cuervo posado en un busto de Palas" 
+                         class="w-72 h-auto rounded-lg shadow-lg border-2 border-poe-dark-teal poem-image-right" 
+                         loading="lazy">
+                    <pre class="poem-text text-left text-poe-dark-teal">
+Una medianoche sombría, mientras yo,
+    cansado, meditabundo, hojeaba un curioso volumen
+        de olvidadas doctrinas,
+mientras cabeceaba, casi dormido,
+    de pronto se oyó un golpe,
+        como de alguien que llamaba suavemente a mi puerta.
+"Es un visitante", me dije, "llamando a mi puerta;
+        solo eso y nada más".
+
+¡Ah, qué nítidamente lo recuerdo,
+    aquel helado diciembre! ¡Y cada agonizante rescoldo
+        dibujaba su fantasma en el suelo!
+Con anhelo esperaba el día; en vano
+    había buscado en mis libros para que cesara el dolor
+        por mi perdida Leonora,
+por la rara y radiante doncella
+    a quien los ángeles llamaban Leonora:
+        ¡aquí, sin nombre, para siempre!
+
+Y el sedoso y triste incierto crujido
+    de cada cortina purpúrea me llenaba,
+        me llenaba de terrores fantásticos que nunca antes sentí;
+de modo que, para calmar el latido de mi corazón,
+    me puse de pie, repitiéndome:
+        "Es un visitante rogando entrada a mi puerta,
+un tardío visitante rogando entrada a mi puerta;
+        eso es, y nada más".
+
+Pronto mi alma se sintió más fuerte;
+    ya sin titubeos, dije:
+        "Señor, o Señora, en verdad os pido perdón;
+pero el hecho es que yo estaba durmiendo, y tan suavemente
+    habéis llamado, y tan levemente
+        habéis golpeado, golpeado a mi puerta,
+que apenas estaba seguro de haberlo oído".
+        Y así abrí de par en par la puerta.
+            ¡Oscuridad allí, y nada más!
+
+Profundamente en la oscuridad escudriñé,
+    mucho tiempo estuve allí, asombrado, temiendo,
+        dudando, soñando sueños que ningún mortal
+se había atrevido a soñar antes;
+    pero el silencio no se rompió, y ninguna señal dio
+        y la única palabra allí hablada fue el susurro de un nombre,
+"¡Leonora!" Esto lo susurré, y un eco
+        susurró de vuelta la palabra, "¡Leonora!"
+            ¡Solo esto y nada más!
+
+De vuelta en la cámara, toda mi alma ardiendo en mí,
+    pronto oí de nuevo un golpe,
+        un poco más fuerte que el anterior.
+"Ciertamente", dije, "ciertamente algo
+    está enrejado en la celosía de mi ventana;
+        dejemos ver qué hay allí, y este misterio exploremos.
+¡Que mi corazón se calme por un momento y este misterio explore;
+        es el viento y nada más!".
+
+Abierta de par en par la abrí;
+    cuando, con muchos aleteos y muchos revoloteos,
+        entró un majestuoso Cuervo de los santos días de antaño.
+No hizo reverencia alguna; no se detuvo ni un instante;
+    sino que, con aire de señor o de dama,
+        se posó sobre el busto de Palas justo encima de la puerta de mi cámara;
+se posó y se sentó, y nada más.
+
+Entonces este pájaro de ébano, al inducir mi triste fantasía a la sonrisa
+    por la grave y severa decencia del continente
+        que llevaba,
+"Aunque tu cresta esté rapada y sin adornos, tú", dije,
+    "ciertamente no eres un cobarde, viejo Cuervo espantoso y demacrado
+        que erras desde las costas de la Noche.
+Dime cuál es tu nombre señorial en las costas plutonianas".
+        Dijo el Cuervo: "Nunca más".
+                    </pre>
+                </div>
+                
+                <div class="clearfix mb-12">
+                    <img src="https://placehold.co/300x350/232323/9be3cc?text=LENORE" 
+                         alt="Ilustración de una figura femenina melancólica" 
+                         class="w-72 h-auto rounded-lg shadow-lg border-2 border-poe-dark-teal poem-image-left" 
+                         loading="lazy">
+                    <pre class="poem-text text-left text-poe-dark-teal">
+Me maravillé mucho al oír a este ave deforme
+    hablar tan claramente, aunque su respuesta
+        poca pertinencia o alivio traía;
+pues debemos conceder que ningún ser humano
+    ha sido bendecido con ver
+        un ave sobre el dintel de la puerta de su cámara,
+un ave o una bestia sobre el busto esculpido
+    sobre la puerta de su cámara,
+        con un nombre como "Nunca más".
+
+Pero el Cuervo, sentado solitario en el busto plácido,
+    no dijo más, como si en esa sola palabra
+        hubiera derramado su alma.
+Y entonces yo dije: "Otros amigos se han ido antes;
+    mañana él me dejará, como mis Esperanzas
+        han volado antes".
+Entonces el ave dijo: "Nunca más".
+
+Sobresaltado por el quiebre del silencio
+    tan apropiadamente respondido,
+        "Sin duda", dije, "lo que profiere
+es su único acervo y toda su provisión
+    de un amo infeliz al que un desastre implacable
+        persiguió implacablemente hasta que sus canciones
+tuvieron un solo estribillo, ese lamento de esperanza,
+        "¡Nunca, oh, nunca más!"
+            
+Pero el Cuervo, al inducir mi triste fantasía a la sonrisa
+    por la grave y severa decencia del continente
+        que llevaba,
+"Aunque tu cresta esté rapada y sin adornos, tú", dije,
+    "ciertamente no eres un cobarde, viejo Cuervo espantoso y demacrado
+        que erras desde las costas de la Noche.
+Dime cuál es tu nombre señorial en las costas plutonianas".
+        Dijo el Cuervo: "Nunca más".
+
+"¡Profeta!", dije, "¡cosa del mal! —¡Pájaro o demonio!
+    —¡Si por el Tentador enviado, o si la tempestad te arrojó
+        aquí a esta orilla,
+desolado pero todavía intrépido, a esta tierra desierta,
+    a esta casa de horror encantada—
+        dime sinceramente, te imploro—
+¿Hay—hay bálsamo en Galaad? —Dime— ¡te imploro!"
+        Dijo el Cuervo: "Nunca más".
+
+"¡Profeta!", dije, "¡cosa del mal! —¡Pájaro o demonio!
+    —¡Por ese Cielo que se extiende sobre nosotros—
+        por ese Dios a quien ambos adoramos—
+dile a esta alma cargada de penas si, dentro del Edén lejano,
+    abrazará a una santa doncella
+        a quien los ángeles llaman Leonora—
+¡abrazará a una rara y radiante doncella
+    a quien los ángeles llaman Leonora!"
+        Dijo el Cuervo: "Nunca más".
+
+"¡Que esa palabra sea la señal de nuestra partida, pájaro o demonio!",
+    gritó, poniéndome de pie.
+        "¡Vuelve a la tempestad y a la orilla plutoniana!
+¡No dejes pluma negra como un recuerdo
+    de la mentira que tu alma ha dicho!
+        ¡Deja mi soledad intacta!
+¡Saca tu pico de mi corazón y tu forma del dintel de mi puerta!"
+        Dijo el Cuervo: "Nunca más".
+
+Y el Cuervo, sin volar, sigue posado, sigue posado
+    en el pálido busto de Palas justo encima de la puerta de mi cámara;
+        y sus ojos tienen todo el parecido
+de un demonio que está soñando; y la luz de la lámpara que sobre él se proyecta
+    arroja su sombra sobre el suelo;
+        y mi alma de esa sombra que yace flotando en el suelo
+¡no se levantará—nunca más!
+                    </pre>
+                </div>
+
+            </div>
+        </main>
+        
+        <footer class="bg-poe-dark-teal text-poe-mint/50 text-center py-4 text-xs border-t-2 border-poe-secondary-teal">
+            <p>&copy; 2025 Revista Poe. Todos los derechos reservados al abismo.</p>
+        </footer>
+
+    </div>
+</body>
+</html>

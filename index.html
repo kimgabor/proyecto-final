@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revista - Edgar Allan Poe: Lo Macabro y lo Gótico</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Georgia&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'poe-mint': '#9be3cc', // El verde claro/menta del encabezado y acentos
+                        'poe-dark-teal': '#344955', // El azul verdoso oscuro principal
+                        'poe-secondary-teal': '#486372', // Un tono intermedio para los bloques secundarios
+                        'poe-black': '#000000', // Negro puro para el fondo
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Georgia', 'serif'], // Para dar un toque más clásico a los títulos de historias
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Estilos generales: Fondo negro, texto principal blanco, borde del contenedor */
+        body {
+            background-color: #000000;
+        }
+        .page-container {
+            border: 4px solid #344955; /* Borde oscuro basado en la paleta */
+        }
+        /* Estilo específico para el título destacado (se puede mantener aquí por si se añaden efectos complejos) */
+        .featured-title {
+            line-height: 0.85; /* Ajuste para un efecto de "apilado" más dramático */
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.7);
+        }
+        /* Estilo para los videos pequeños en la columna lateral */
+        .small-video {
+            /* TAMAÑO AUMENTADO */
+            width: 128px; 
+            height: 128px;
+            /* FIN TAMAÑO AUMENTADO */
+            border-radius: 9999px; /* rounded-full */
+            object-fit: cover;
+            border: 2px solid #9be3cc; /* poe-mint */
+        }
+        /* Aseguramos que el contenedor del video sea flexible para que el título quepa */
+        .aside-link-container {
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body class="text-white">
+    <div class="page-container max-w-7xl mx-auto shadow-2xl shadow-poe-dark-teal/50">
+
+        <header class="bg-poe-mint text-poe-dark-teal py-6 text-center border-b-4 border-poe-dark-teal">
+            <p class="text-xs md:text-sm font-bold uppercase tracking-[0.5em] mb-1">
+                PUBLICACIÓN ANUAL
+            </p>
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight uppercase">
+                POE
+            </h1>
+            <h2 class="text-lg md:text-xl font-medium tracking-widest mt-1">
+                LO MACABRO Y LO GÓTICO
+            </h2>
+        </header>
+
+        <nav class="bg-poe-dark-teal text-white flex flex-wrap justify-center items-center py-3 text-sm border-b-2 border-poe-mint space-x-4 md:space-x-8 px-4">
+            
+            <svg class="h-6 w-6 fill-current text-poe-mint" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M17.47 2.22c-1.44-.33-3.18 0-4.66 1.05-1.48 1.05-2.22 2.37-2.96 3.7-.74 1.33-1.48 2.37-2.96 3.7-1.48 1.33-3.22 1.66-4.66 1.33A2.08 2.08 0 001 13.88c0 1.25.74 2.37 2.22 3.32C4.7 18.25 6.44 18.58 7.92 17.53c1.48-1.05 2.22-2.37 2.96-3.7.74-1.33 1.48-2.37 2.96-3.7 1.48-1.33 3.22-1.66 4.66-1.33A2.08 2.08 0 0023 10.12c0-1.25-.74-2.37-2.22-3.32C19.3 5.75 17.56 5.42 16.08 6.47c-1.48 1.05-2.22 2.37-2.96 3.7-.74 1.33-1.48 2.37-2.96 3.7-1.48 1.33-3.22 1.66-4.66 1.33C4.7 12.87 3.96 11.75 3.96 10.5c0-.42.06-.82.17-1.19.1-.36.27-.7.49-1.02.22-.32.51-.61.86-.88.35-.26.77-.48 1.25-.66.48-.19 1.01-.32 1.6-.4.59-.08 1.2-.08 1.84 0 .64.08 1.25.26 1.84.55.59.29 1.14.65 1.65 1.08.51.43.97.94 1.38 1.52.41.58.76 1.22 1.04 1.9.28.69.49 1.42.63 2.19.14.77.19 1.57.14 2.37-.05.8-.23 1.58-.55 2.33-.32.75-.78 1.45-1.38 2.08-.6.63-1.36 1.18-2.27 1.62-.91.44-1.97.77-3.18.99-1.21.22-2.55.33-4.02.33s-2.81-.11-4.02-.33c-1.21-.22-2.27-.55-3.18-.99-.91-.44-1.67-.99-2.27-1.62-.6-.63-1.06-1.33-1.38-2.08-.32-.75-.5-1.53-.55-2.33-.05-.8-.01-1.6.14-2.37.14-.77.35-1.5.63-2.19.28-.68.63-1.32 1.04-1.9.41-.58.87-1.09 1.38-1.52.51-.43 1.06-.79 1.65-1.08.59-.29 1.2-.47 1.84-.55.64-.08 1.25-.08 1.84 0 .59.08 1.11.21 1.6.4.49.19.91.41 1.25.66.35.27.64.56.86.88.22.32.39.66.49 1.02.11.37.17.77.17 1.19 0 .25-.03.49-.09.73-.06.24-.16.47-.28.68-.12.21-.27.41-.46.59-.18.18-.4.34-.64.47-.24.13-.5.23-.78.3-.28.07-.57.1-.87.1-.3 0-.59-.03-.87-.1-.28-.07-.54-.17-.78-.3-.24-.13-.46-.29-.64-.47-.18-.18-.34-.38-.46-.59-.12-.21-.22-.44-.28-.68-.06-.24-.09-.48-.09-.73 0-.25.03-.49.09-.73.06-.24.16-.47.28-.68.12-.21.27-.41.46-.59.18-.18.4-.34.64-.47.24-.13.5.23.78.3-.28.07-.57.1-.87.1-.3 0-.59-.03-.87-.1z" fill-rule="evenodd" clip-rule="evenodd"/>
+            </svg>
+            
+            <a href="Relatos.html" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Relatos</a>
+            <a href="Poema.html" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Poemas</a>
+            <a href="Biografia.html" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Biografía</a>
+            
+            <svg class="h-6 w-6 fill-current text-poe-mint" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 18c-4.418 0-8-3.582-8-8s3.582-8 8-8 8 3.582 8 8-3.582 8-8 8zm-4-9a1 1 0 100 2 1 1 0 000-2zm8 0a1 1 0 100 2 1 1 0 000-2zm-4 4c-1.333 0-2.333.667-3 2h6c-.667-1.333-1.667-2-3-2z" fill-rule="evenodd" clip-rule="evenodd"/>
+            </svg>
+            
+            <a href="Galeria.html" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Galería</a>
+            <a href="Contacto.html" class="text-white hover:text-poe-mint transition duration-200 font-bold uppercase">Contacto</a>
+            <span class="ml-4 text-xs text-poe-mint opacity-75">EDICIÓN 2025</span>
+        </nav>
+
+        <main class="bg-poe-dark-teal flex flex-col lg:flex-row min-h-[700px]">
+
+            <section class="lg:w-2/3 p-4 md:p-8 flex items-center justify-center">
+                <div class="bg-poe-dark-teal p-4 md:p-8 w-full max-w-4xl text-white rounded-lg border-2 border-poe-secondary-teal">
+                    <p class="text-center text-xs uppercase tracking-[0.5em] text-poe-mint/70 mb-2">
+                        Trailer Destacado
+                    </p>
+                    <div class="text-center mb-6">
+                        <h3 class="featured-title text-5xl md:text-8xl font-serif font-extrabold text-poe-mint tracking-wider uppercase">
+                            La <br> Caída <br> de Usher
+                        </h3>
+                    </div>
+                    
+                    <div class="w-full mt-6 rounded-lg overflow-hidden shadow-xl border-4 border-poe-secondary-teal">
+                        <video 
+                            controls 
+                            poster="https://placehold.co/1200x700/333333/ffffff?text=PORTADA+DEL+VIDEO+PRINCIPAL" 
+                            class="w-full h-auto object-cover">
+                            <source src="videos/la_caida_de_usher_trailer.mp4" type="video/mp4">
+                            Tu navegador no soporta el elemento de video.
+                        </video>
+                    </div>
+
+                    <p class="text-right text-xs mt-4 italic text-poe-mint/70">
+                        Adaptación Cinematográfica de **Netflix**
+                    </p>
+                </div>
+            </section>
+
+            <aside class="lg:w-1/3 p-4 md:p-8 flex flex-col space-y-4 border-t-2 lg:border-t-0 lg:border-l-2 border-poe-secondary-teal">
+                
+                <h3 class="text-2xl font-bold uppercase text-poe-mint tracking-wider mb-2 border-b border-poe-mint pb-1">
+                    Otros Títulos
+                </h3>
+
+                <a href="Cuervo.html" class="flex items-center justify-between p-4 bg-poe-secondary-teal text-white font-bold rounded-lg shadow-md hover:shadow-2xl hover:bg-poe-secondary-teal/80 transition duration-300 border-2 border-poe-mint/50 group aside-link-container">
+                    <span class="text-xl md:text-2xl tracking-wide group-hover:text-poe-mint">EL CUERVO</span>
+                    
+                    <video 
+                        class="small-video" 
+                        controls 
+                        loop muted autoplay 
+                        poster="https://placehold.co/128x128/282828/9be3cc?text=1">
+                        <source src="CUERVO.mp4" type="video/mp4">
+                        Tu navegador no soporta el video.
+                    </video>
+                </a>
+
+                <a href="#" class="flex items-center justify-between p-4 bg-poe-secondary-teal text-white font-bold rounded-lg shadow-md hover:shadow-2xl hover:bg-poe-secondary-teal/80 transition duration-300 border-2 border-poe-mint/50 group aside-link-container">
+                    <span class="text-xl md:text-2xl tracking-wide group-hover:text-poe-mint">EL GATO NEGRO</span>
+                    
+                    <video 
+                        class="small-video" 
+                        controls 
+                        loop muted autoplay 
+                        poster="https://placehold.co/128x128/000000/9be3cc?text=2">
+                        <source src="videos/gato_negro_clip.mp4" type="video/mp4">
+                        Tu navegador no soporta el video.
+                    </video>
+                </a>
+
+                <a href="#" class="flex items-center justify-between p-4 bg-poe-secondary-teal text-white font-bold rounded-lg shadow-md hover:shadow-2xl hover:bg-poe-secondary-teal/80 transition duration-300 border-2 border-poe-mint/50 group aside-link-container">
+                    <span class="text-xl md:text-2xl tracking-wide group-hover:text-poe-mint">EL CORAZÓN DELATOR</span>
+                    
+                    <video 
+                        class="small-video" 
+                        controls 
+                        loop muted autoplay 
+                        poster="https://placehold.co/128x128/8B0000/9be3cc?text=3">
+                        <source src="videos/corazon_delator_clip.mp4" type="video/mp4">
+                        Tu navegador no soporta el video.
+                    </video>
+                </a>
+
+            </aside>
+        </main>
+        
+        <footer class="bg-poe-dark-teal text-poe-mint/50 text-center py-4 text-xs border-t-2 border-poe-secondary-teal">
+            <p>&copy; 2025 Revista Poe. Todos los derechos reservados al abismo.</p>
+        </footer>
+
+    </div>
+</body>
+</html>
